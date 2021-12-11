@@ -11,4 +11,10 @@ Pour que notre machine, décrit dans notre plan technique, existe, pour qu'elle 
 Une classé décrit donc notre machine, et une instance est notre machine fonctionnelle.
 
 ## VARIABLES ET MÉTHODES
-Dans une classe, nous décrivons ses spécifications (propriétés et fonctionnalités) à l'aide de **variable** et de **méthodes**.
+Dans une classe, nous décrivons ses spécifications (propriétés et fonctionnalités) à l'aide de **variables** et de **méthodes**.
+Dans l'exemple de notre machine:
+- les variables décrivent des fait, des données sur la machine (son voltage, ses dimensions, son nom, sa taille,...)
+- les méthodes sont des fonctionnaltiés, des actions que la machine peut effectuer.
+Une variable est une donnée, une information
+
+## PRINCIPE D'UNE VARIABLE
