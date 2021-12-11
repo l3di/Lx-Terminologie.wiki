@@ -4,8 +4,11 @@ Comprendre les concepts de classe, instances, variables, méthodes, paramètres,
 
 ## CLASSES ET INSTANCES
 
-Une classe, indiqué par le mot clé `class`, est comme un plan d'architecte ou un plan technique d'une machine. Il décrit donc un concept, un fonctionnement, les spécifications d'une machine mais n'est pas fonctionnel. Ainsi une classe n'a donc pas d'existance dans notre monde 3D.
+Une classe, indiqué par le mot clé `class`, est comme un plan d'architecte ou un plan technique d'une machine. Il décrit un concept, un fonctionnement, les spécifications d'une machine mais n'est pas fonctionnel. Ainsi une classe n'a donc pas d'existence dans notre monde 3D.
 
 Pour que notre machine, décrit dans notre plan technique, existe, pour qu'elle soit fonctionnelle, nous devons la produire, l'usiner. En code, nous allons suivre le même principe. Pour pouvoir utiliser ce que nous avons décrit dans une classe, nous allons devoir la "produire". Dans Unity cela se fait par la méthode `Instantiate`, et la version produite s'appelle une `instance`.
 
-Une instance est donc une version fonctionnelle de notre classe, qui a une présence dans notre monde 3D.
+Une classé décrit donc notre machine, et une instance est notre machine fonctionnelle.
+
+## VARIABLES ET MÉTHODES
+Dans une classe, nous décrivons ses spécifications (propriétés et fonctionnalités) à l'aide de **variable** et de **méthodes**.
