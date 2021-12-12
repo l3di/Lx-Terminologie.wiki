@@ -23,16 +23,20 @@ Une méthode est une action.
 
 
 ## UNE VARIABLE (en cours)
-Comme évoqué juste avant, une variable est une information, une donnée.
-En informatique, une donnée est stocké en mémoire. Et chaque byte de mémoire a une adresse afin que nous puissions retrouver là ou se trouve la donnée.
-Un peu comme une place de parking dans les grand complexes de parkings, ont une numéro
-Pour accéder à cette donnée en mémoire il nous faut donc avoir une adresse vers cet espace mémoire
+Comme évoqué, une variable est une information, une donnée.
+En informatique, une donnée est stocké en mémoire. 
 
+On peut imaginer notre mémoire comme un parking géant, qui accueil toute taille de véhicule. Il n'a cependant qu'une seule taille d'emplacement. Et selon la taille de notre véhicule (twingo, break, camionette, camion, semi-remoque, ...) nous allons donc devoir occuper un ou plusieurs emplacements.
 
-En code, une variable est représenté par un type et un nom.
-ex. `int nombreDePersonnes`
-Le type permet de réserver précisément la mémoire nécessaire pour stocker ce que l'on souhaite.
-Le nom nous permet de facilement utiliser cette information dans notre code.
+Vu que le parking est gigantesque, pour pouvoir facilement retrouver notre véhicule, chaque emplacement a une numéro unique.
+En informatique, ce numéro unique permettant d'identifier un emplacement s'appel **une adresse mémoire**.
 
-Nous venons de présenter une variable comme une donnée, une information.
-C# est un langage strict, cela signifie qu'il est attendu de notre part que nous indiquions pour chaque variable le type d'info
+Utiliser directement une adresse mémoire dans notre code ne serait cognitivement pas pratique, car il faudrait se souvenir à quoi correspond chaque adresse mémoire. De plus, à chaque utilisations de notre application, les emplacements mémoires disponibles ne sont jamais les mêmes, ce serait donc impossible. Ainsi, nous pouvons donner à chaque données que nous voulons stocker, un identifiant, **un nom** de notre choix.
+Et c'est le programme qui associera ce nom avec l'emplacement de mémoire qui aura été réservé parmi les emplacements disponibles au moment voulu.
+
+Et tout comme dans notre exemple de véhicules dans un parking, en code nous dons également indiquer quelle taille de mémoire nous devons réserver pour pouvoir stocker notre donnée. Cette indication de taille se fait en déclarant le **type de donnée** _(int, float, string, bool, GameObject, Transform, ...)_ que nous souhaitons y stocker.
+
+En code, une variable est donc représenté par un type et un nom ex. `int nombreDePersonnes`
+
+Le type permet ainsi de réserver précisément la mémoire nécessaire pour stocker ce que l'on souhaite.
+Le nom nous permet de facilement accéder à ce que nous avons stocké.
