@@ -28,7 +28,7 @@ En informatique, une donnée est stocké en mémoire.
 
 On peut imaginer notre mémoire comme un parking géant, qui accueil toute taille de véhicule. Il n'a cependant qu'une seule taille d'emplacement. Selon la taille de notre véhicule (twingo, break, camionette, camion, semi-remoque, ...) nous allons donc devoir occuper un ou plusieurs emplacements.
 
-Vu que le parking est gigantesque, pour pouvoir facilement retrouver notre véhicule, chaque emplacement a une numéro unique.
+Vu que le parking est gigantesque, pour pouvoir facilement retrouver notre véhicule, chaque emplacement a un numéro unique.
 En informatique, ce numéro unique permettant d'identifier un emplacement s'appel **une adresse mémoire**.
 
 Utiliser directement une adresse mémoire dans notre code ne serait cognitivement pas pratique, car il faudrait se souvenir à quoi correspond chaque adresse mémoire. De plus, à chaque utilisations de notre application, les emplacements mémoires disponibles ne sont jamais les mêmes, ce serait donc impossible. Ainsi, nous pouvons donner à chaque données que nous voulons stocker, un identifiant, **un nom** de notre choix.
