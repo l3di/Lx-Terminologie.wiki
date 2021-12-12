@@ -22,7 +22,7 @@ Une variable est une donnée, une information.
 Une méthode est une action.
 
 
-## UNE VARIABLE (en cours)
+## UNE VARIABLE
 Comme évoqué, une variable est une information, une donnée.
 En informatique, une donnée est stocké en mémoire. 
 
@@ -34,9 +34,11 @@ En informatique, ce numéro unique permettant d'identifier un emplacement s'appe
 Utiliser directement une adresse mémoire dans notre code ne serait cognitivement pas pratique, car il faudrait se souvenir à quoi correspond chaque adresse mémoire. De plus, à chaque utilisations de notre application, les emplacements mémoires disponibles ne sont jamais les mêmes, ce serait donc impossible. Ainsi, nous pouvons donner à chaque données que nous voulons stocker, un identifiant, **un nom** de notre choix.
 Et c'est le programme qui associera ce nom avec l'emplacement de mémoire qui aura été réservé parmi les emplacements disponibles au moment voulu.
 
-Comme dans notre exemple, en code nous devons également indiquer quelle taille de mémoire nous souhaitons réserver pour pouvoir stocker notre donnée. Cette indication de taille se fait en déclarant le **type de donnée** _(int, float, string, bool, GameObject, Transform, ...)_ que nous souhaitons y stocker.
+Comme dans notre exemple, en code nous devons également indiquer quelle taille de mémoire nous souhaitons réserver pour pouvoir stocker notre donnée. Cette indication de taille se fait en déclarant le **type de donnée** _(int, float, string, bool, GameObject, Transform, ...)_ que nous souhaitons y stocker. A partir de ce `**type**`, le programme sera en mesure de réserver l'espace mémoire nécessaire.
 
-En code, une variable est donc représenté par un type et un nom ex. `int nombreDePersonnes`
+En code, une variable est donc représenté par un **type** et un **nom** ex. `int nombreDePersonnes`
 
-Le type permet ainsi de réserver précisément la mémoire nécessaire pour stocker ce que l'on souhaite.
-Le nom nous permet de facilement accéder à ce que nous avons stocké.
+Le **type** permet ainsi de réserver précisément la mémoire nécessaire pour stocker ce que l'on souhaite.
+Le **nom** nous permet de facilement accéder à ce que nous avons stocké.
+
+## LES METHODES (en cours)
