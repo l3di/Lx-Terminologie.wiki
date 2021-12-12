@@ -22,7 +22,7 @@ Une variable est une donnée, une information.
 Une méthode est une action.
 
 
-## UNE VARIABLE
+## UNE VARIABLE (en cours)
 Comme évoqué juste avant, une variable est une information, une donnée.
 En informatique, une donnée est stocké en mémoire. Et chaque byte de mémoire a une adresse afin que nous puissions retrouver là ou se trouve la donnée.
 Un peu comme une place de parking dans les grand complexes de parkings, ont une numéro
