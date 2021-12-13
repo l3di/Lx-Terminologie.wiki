@@ -42,3 +42,4 @@ Le **type** permet ainsi de réserver précisément la mémoire nécessaire pour
 Le **nom** nous permet de facilement accéder à ce que nous avons stocké.
 
 ## LES METHODES (en cours)
+Les méthodes sont la description des actions qu'une instance de notre classe peut mener. Ces actions peuvent être des ordres à accomplir ou des questions.
