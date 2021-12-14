@@ -3,6 +3,7 @@ Vous introduire à la logique et terminologie de base d'écriture de code.
 Comprendre les concepts de classe, instances, variables, méthodes, paramètres, valeurs de retour,...
 
 # CLASSES
+## CONCEPT & DÉCLARATION
 Une classe, indiqué par le mot clé `class`, est comme un plan d'architecte ou un plan technique d'une machine. Il décrit un concept, un fonctionnement, les spécifications d'une machine mais n'est pas fonctionnel. Ainsi une classe n'a donc pas d'existence dans notre monde 3D.
 
 La déclaration d'une classe est composé de 4 éléments:
@@ -16,6 +17,7 @@ public class NomDeMaClasse
 
 }
 ```
+### ACCESSIBILITÉ
 Nous reviendrons plus tard sur la notion d'accessibilité.
 
 ### NOM DE LA METHODE
@@ -30,7 +32,7 @@ Le corps de la classe est déclaré entre parenthèses suivant son nom. Elle con
 # INSTANCES
 Pour que notre machine, décrit dans notre plan technique, existe, pour qu'elle soit fonctionnelle, nous devons la produire, l'usiner. En code, nous allons suivre le même principe. Pour pouvoir utiliser ce que nous avons décrit dans une classe, nous allons devoir la "produire". Cette version "produite" de la classe s'appelle une `instance`.
 
-Une classé décrit donc notre machine, et une instance est notre machine fonctionnelle.
+Une classe décrit/défini donc notre machine, et une instance est notre machine fonctionnelle.
 Tout comme nous pouvons produire plusieurs copies de la même machine à partir d'un plan, nous pouvons avoir plusieurs instances d'une même classe.
 
 # VARIABLES & MÉTHODES
