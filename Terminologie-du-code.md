@@ -118,7 +118,7 @@ bool HasJumped()
 Quand une méthode a un type de retour différent de `void`, il doit obligatoirement renvoyer une réponse et donc contenir la commande `return`.
 Ce mot clé mets fin à la méthode et renvoi une réponse. Dans notre exemple, elle répondra toujours `false`.
 
-Dans une méthode ayant un retour void, ce mots clé peut également être utiliser pour mettre prématurément fin à la méthode, mais elle ne sera suivi de rien.
+Dans une méthode ayant un retour `void`, ce mots clé peut également être utiliser pour mettre prématurément fin à la méthode, mais elle ne sera suivi de rien.
 ```
 void Jump()
 {
