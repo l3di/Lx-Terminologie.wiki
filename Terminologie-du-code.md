@@ -16,7 +16,7 @@ Tout comme nous pouvons produire plusieurs copies de la même machine à partir 
 
 `}`
 
-## VARIABLES vs MÉTHODES
+## VARIABLES & MÉTHODES
 Dans une classe, nous décrivons ses spécifications (propriétés et fonctionnalités) à l'aide de **variables** et de **méthodes**.
 Dans l'exemple de notre machine:
 - les variables décriraient des fait, des données sur la machine (son voltage, ses dimensions, son nom, sa taille,...)
@@ -26,7 +26,7 @@ Une variable est une donnée, une information.
 Une méthode est une action.
 
 
-## UNE VARIABLE
+### UNE VARIABLE
 Comme évoqué, une variable est une information, une donnée.
 En informatique, une donnée est stocké en mémoire. 
 
@@ -45,5 +45,5 @@ En code, une variable est donc représenté par un **type** et un **nom** ex. `i
 Le **type** permet ainsi de réserver précisément la mémoire nécessaire pour stocker ce que l'on souhaite.
 Le **nom** nous permet de facilement accéder à ce que nous avons stocké.
 
-## LES METHODES (en cours)
+### LES METHODES (en cours)
 Les méthodes sont la description des actions qu'une instance de notre classe peut mener. Ces actions peuvent être des ordres à accomplir ou des questions.
