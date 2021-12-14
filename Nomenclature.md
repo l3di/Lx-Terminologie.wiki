@@ -14,12 +14,14 @@ ex. `beau_mais_frais_mais_beau`
 # Conventions en C# dans Unity
 ## Classes
 **Convention**: PascalCase.<br>
-**Vocabulaire**: Noms/substatifs, pas de verbes.<br>
+**Vocabulaire**: Noms/substatifs, pas de verbes.
+
 ex. Player, PlayerController, Spawner, ...<br>
 _éviter: ControlPlayer, Spawn_
 ## Méthodes
 **Convention**: PascalCase. <br>
-**Vocabulaire**: Verbes, car il s'agit d'actions.<br>
+**Vocabulaire**: Verbes, car il s'agit d'actions.
+
 _ex. Jump(), Run(), Take(), Shoot(), Move(), Launch()..._<br>
 
 ! Pour les paramètres d'une méthode, utilisez le camelCase.
