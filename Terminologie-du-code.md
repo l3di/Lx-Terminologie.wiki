@@ -66,7 +66,7 @@ En code, une variable est donc représenté par un **type** et un **nom** ex. `i
 Le **type** permet ainsi de réserver précisément la mémoire nécessaire pour stocker ce que l'on souhaite.
 Le **nom** nous permet de facilement accéder à ce que nous avons stocké.
 
-## LES METHODES (en cours)
+## LES METHODES
 Les méthodes sont la description des actions qu'une instance de notre classe peut mener.
 La déclaration d'une méthode est composée de 4 parties:
 - un type de retour
@@ -88,13 +88,13 @@ exemple d'un ordre: Saute!
 ```
 void Jump()
 ``` 
-lit. `néant Saute()`. **Aucune** réponse n'est attendue, d'où le **void** (_néant_) qui précède le nom de la méthode lors de sa déclaration
+lit. `néant Saute()`. **Aucune réponse** n'est attendue, d'où le **void** (_néant_) qui précède le nom de la méthode lors de sa déclaration
 
 exemple d'une question: A sauté? 
 ```
 bool HasJumped()
 ```
-lit. 'booléen A_Sauté()'. **Une** réponse **oui/non** est attendue, d'où le **bool** (_booléen_) qui précède le nom de la méthode lors de sa déclaration
+lit. 'booléen A_Sauté()'. **Une réponse oui/non** est attendue, d'où le **bool** (_booléen_) qui précède le nom de la méthode lors de sa déclaration
 
 ### NOM DE LA METHODE
 Selon le langage de programmation utilisé, nous suivons d'autres conventions de nomenclature.
@@ -108,7 +108,8 @@ On pourrait reprendre notre exemple du saut, mais pour lequel on devrait précis
 
 exemple d'un ordre: Saute à 0.5 mètres!
 
-L'appel d'une telle méthode avec des précisions, qu'on appel paramètres, se ferait de la manière suivante:
+Les précisions, appelés paramètres, sont indiqué entre les parenthèses qui suivent le nom de la méthode.
+L'appel d'une telle méthode avec des paramètres se ferait de la manière suivante:
 ```
 Jump(0.5);
 ``` 
@@ -117,9 +118,12 @@ La déclaration/définition de cette méthode devrait alors être comme suit:
 void Jump(float height)
 ``` 
 lit. néant Saute(hauteur en virgule flottante)
+Mais on peut très bien avoir plusieurs paramètres:
 
 ### CORPS DE LA METHODE (method body)
-
+```
+void Jump(float height, float distance)
+``` 
 Le corps de la méthode défini le contenu d'une méthode, les actions concrètes qui seront menées quand cette méthode est appelée. Ce corps de méthode est indiqué entre parenthèses, à la suite de sa signature.
 ```
 void Jump()
