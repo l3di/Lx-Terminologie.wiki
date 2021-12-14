@@ -3,7 +3,7 @@ Vous introduire à la logique et terminologie de base d'écriture de code.
 Comprendre les concepts de classe, instances, variables, méthodes, paramètres, valeurs de retour,...
 
 # CLASSES
-## CONCEPT & DÉCLARATION
+## Concept & déclaration
 Une classe, indiqué par le mot clé `class`, est comme un plan d'architecte ou un plan technique d'une machine. Il décrit un concept, un fonctionnement, les spécifications d'une machine mais n'est pas fonctionnel. Ainsi une classe n'a donc pas d'existence dans notre monde 3D.
 
 La déclaration d'une classe est composé de 4 éléments:
@@ -17,16 +17,16 @@ public class NomDeMaClasse
 
 }
 ```
-### ACCESSIBILITÉ
+### Accessibilité
 Nous reviendrons plus tard sur la notion d'accessibilité.
 
-### NOM DE LA METHODE
+### Nomenclature
 Selon le langage de programmation utilisé, nous suivons d'autres conventions de nomenclature.
 En C#, une classe commence toujours par une majuscule `class Player`. Si elle est composée de plusieurs mots, tous les mots sont attachés, mais chaque première lettre d'un mot est en majuscule `class PlayerController`.
 
 Cette écriture s'appel le **PascalCase**.
 
-### CORPS DE LA CLASSE
+### Corps
 Le corps de la classe est déclaré entre parenthèses suivant son nom. Elle contiendra toutes ses données et actions.
 
 # INSTANCES
