@@ -17,14 +17,17 @@ public class NomDeMaClasse
 
 }
 ```
+
 ### Accessibilité
 Nous reviendrons plus tard sur la notion d'accessibilité.
+
 
 ### Nomenclature
 Selon le langage de programmation utilisé, nous suivons d'autres conventions de nomenclature.
 En C#, une classe commence toujours par une majuscule `class Player`. Si elle est composée de plusieurs mots, tous les mots sont attachés, mais chaque première lettre d'un mot est en majuscule `class PlayerController`.
 
 Cette écriture s'appel le **PascalCase**.
+
 
 ### Corps
 Le corps de la classe est déclaré entre parenthèses suivant son nom. Elle contiendra toutes ses données et actions.
@@ -76,8 +79,9 @@ La déclaration d'une méthode est composée de 4 parties:
 
 
 
-### TYPE DE RETOUR (return type)
-<br>Les actions que l'on peut effectuer sont soit:
+
+### Type de retour (return type)
+Les actions que l'on peut effectuer sont soit:
 - des ordres à accomplir, ou
 - des questions.
 
@@ -96,13 +100,17 @@ bool HasJumped()
 ```
 lit. 'booléen A_Sauté()'. **Une réponse oui/non** est attendue, d'où le **bool** (_booléen_) qui précède le nom de la méthode lors de sa déclaration
 
-### NOM DE LA METHODE
+
+
+### Nomeclature
 Selon le langage de programmation utilisé, nous suivons d'autres conventions de nomenclature.
 En C#, une méthode commence toujours par une majuscule `Jump()`. Si elle est composée de plusieurs mots, tous les mots sont attachés, mais chaque première lettre d'un mot est en majuscule `HasJumped()`.
 
 Cette écriture s'appel le **PascalCase**.
 
-### PARAMETRES
+
+
+### Paramètres
 Pour certaines méthodes, il peut également être nécessaire de fournir des précisions pour l'exécution de l'action.
 On pourrait reprendre notre exemple du saut, mais pour lequel on devrait préciser à quelle hauteur le saut doit être effectué.
 
@@ -123,7 +131,9 @@ Mais on peut très bien avoir plusieurs paramètres:
 void Jump(float height, float distance)
 ``` 
 
-### CORPS DE LA METHODE (method body)
+
+
+### Corps (method body)
 Le corps de la méthode défini le contenu d'une méthode, les actions concrètes qui seront menées quand cette méthode est appelée. Ce corps de méthode est indiqué entre parenthèses, à la suite de sa signature.
 ```csharp
 //ORDRE
