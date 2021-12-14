@@ -11,7 +11,7 @@ La déclaration d'une classe est composé de 4 éléments:
 - le mot clé class
 - le nom que l'on souhaite lui donner
 - son corps = son contenu
-```
+```csharp
 public class NomDeMaClasse
 {
 
@@ -85,13 +85,13 @@ La différence entre une question et un ordre, est l'attente d'une réponse. Dan
 Cette différence se fait par l'indication du type de retour. Ce type de retour attendu est indiqué devant le nom de la méthode.
 
 exemple d'un ordre: Saute! 
-```
+```csharp
 void Jump()
 ``` 
 lit. `néant Saute()`. **Aucune réponse** n'est attendue, d'où le **void** (_néant_) qui précède le nom de la méthode lors de sa déclaration
 
 exemple d'une question: A sauté? 
-```
+```csharp
 bool HasJumped()
 ```
 lit. 'booléen A_Sauté()'. **Une réponse oui/non** est attendue, d'où le **bool** (_booléen_) qui précède le nom de la méthode lors de sa déclaration
@@ -110,27 +110,29 @@ exemple d'un ordre: Saute à 0.5 mètres!
 
 Les précisions, appelés paramètres, sont indiqué entre les parenthèses qui suivent le nom de la méthode.
 L'appel d'une telle méthode avec des paramètres se ferait de la manière suivante:
-```
+```csharp
 Jump(0.5);
 ``` 
 La déclaration/définition de cette méthode devrait alors être comme suit:
-```
+```csharp
 void Jump(float height)
 ``` 
 lit. néant Saute(hauteur en virgule flottante)
 Mais on peut très bien avoir plusieurs paramètres:
-
-### CORPS DE LA METHODE (method body)
-```
+```csharp
 void Jump(float height, float distance)
 ``` 
+
+### CORPS DE LA METHODE (method body)
 Le corps de la méthode défini le contenu d'une méthode, les actions concrètes qui seront menées quand cette méthode est appelée. Ce corps de méthode est indiqué entre parenthèses, à la suite de sa signature.
-```
+```csharp
+//ORDRE
 void Jump()
 {
     //Corps de ma méthode
 }
 
+//QUESTION
 bool HasJumped()
 {
     return false;
@@ -140,7 +142,7 @@ Quand une méthode a un type de retour différent de `void`, il doit obligatoire
 Ce mot clé mets fin à la méthode et renvoi une réponse. Dans notre exemple, elle répondra toujours `false`.
 
 Dans une méthode ayant un retour `void`, ce mots clé peut également être utiliser pour mettre prématurément fin à la méthode, mais elle ne sera suivi de rien.
-```
+```csharp
 void Jump()
 {
     // Partie du corps de la méthode qui sera exécuté à l'appel de Jump()
