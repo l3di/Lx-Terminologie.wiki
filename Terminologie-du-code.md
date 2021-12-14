@@ -3,7 +3,7 @@ Vous introduire à la logique et terminologie de base d'écriture de code.
 Comprendre les concepts de classe, instances, variables, méthodes, paramètres, valeurs de retour,...
 
 # CLASSES
-## Concept & déclaration
+### Concept & déclaration
 Une classe, indiqué par le mot clé `class`, est comme un plan d'architecte ou un plan technique d'une machine. Il décrit un concept, un fonctionnement, les spécifications d'une machine mais n'est pas fonctionnel. Ainsi une classe n'a donc pas d'existence dans notre monde 3D.
 
 La déclaration d'une classe est composé de 4 éléments:
