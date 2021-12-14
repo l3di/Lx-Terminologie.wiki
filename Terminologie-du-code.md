@@ -11,6 +11,10 @@ Pour que notre machine, décrit dans notre plan technique, existe, pour qu'elle 
 Une classé décrit donc notre machine, et une instance est notre machine fonctionnelle.
 Tout comme nous pouvons produire plusieurs copies de la même machine à partir d'un plan, nous pouvons avoir plusieurs instances d'une même classe.
 
+`public class NomDeMaClasse`<br>
+`{`
+
+`}`
 
 ## VARIABLES vs MÉTHODES
 Dans une classe, nous décrivons ses spécifications (propriétés et fonctionnalités) à l'aide de **variables** et de **méthodes**.
