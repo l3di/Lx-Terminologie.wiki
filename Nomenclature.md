@@ -36,14 +36,14 @@ void MoveBetween(Vector3 startPosition, Vector3 endPosition)
 
 ```
 
-/!\ Pour des méthodes retournant un booléen (réponse oui/non), il faut que le nom de la méthode pose la question.
+/!\ Pour des méthodes retournant un booléen (réponse oui/non), il faut que le nom de la méthode pose la question.<br>
 _ex. IsJumping, HasWeapon, IsShooting, AnyWarriorAlive(),..._
 
 ## Variables
 **Convention**: camelCase.
 **Vocabulaire**: PAS de verbes, sinon libre.
 
-/!\ Pour des variable booléennes (true/false), il faut que le nom de la variable établi le fait.
+/!\ Pour des variable booléennes (true/false), il faut que le nom de la variable établi le fait.<br>
 _ex. isJumping, hasWeapon, isShooting,..._
 
 ## Constantes
