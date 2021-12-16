@@ -53,5 +53,5 @@ _ex. isJumping, hasWeapon, isShooting,..._
 **Vocabulaire**: Noms/substatifs, pas de verbes.
 
 ## Interfaces
-**Convention**: PascalCase précédé d'un I majuscule ex. IPlayer.<br>
+**Convention**: PascalCase précédé d'un I majuscule ex. IController.<br>
 **Vocabulaire**: pas de contraintes
