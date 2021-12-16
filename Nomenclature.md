@@ -51,3 +51,7 @@ _ex. isJumping, hasWeapon, isShooting,..._
 ## Constantes
 **Convention**: PascalCase.<br>
 **Vocabulaire**: Noms/substatifs, pas de verbes.
+
+## Interfaces
+**Convention**: PascalCase précédé d'un I majuscule ex. IPlayer.<br>
+**Vocabulaire**: pas de contraintes
